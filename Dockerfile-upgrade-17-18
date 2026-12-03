@@ -35,7 +35,7 @@
 #
 # The base is pinned by digest because Railway publishes this image only under the moving
 # `17-18` tag.
-FROM ghcr.io/railwayapp-templates/postgres-ssl/upgrade:17-18@sha256:b6ff5fcb8a45da6f132fa60c8369d33a562b28d5a0d7ef3a52404b8bf575531f
+FROM ghcr.io/railwayapp-templates/postgres-ssl/upgrade:17-18@sha256:0933f04f2818e8879c3a35c0337dc055ca646c9be03c21d22ee13bcd87ae4aee
 
 # The base image's PGDG apt source already lists both the 17 and 18 components. PGDG builds
 # each pg_cron package against the newest server minor and depends on it, so this install
